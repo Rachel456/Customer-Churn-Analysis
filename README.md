@@ -18,4 +18,4 @@
 
 6.Apply k-means to the customer features, leaving out churn and customer_id. Choose k with the elbow method and describe each group. (4 marks)
 
-Conclude with: the model you would deploy, why, and two actions the company could take to reduce churn.
+**Conclude with**: the model you would deploy, why, and two actions the company could take to reduce churn.
